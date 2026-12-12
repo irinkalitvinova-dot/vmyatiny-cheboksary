@@ -423,7 +423,7 @@ footer a:hover{text-decoration:underline}
     try { await navigator.clipboard.writeText(text); copied = true; } catch (_) {}
     done.textContent = copied
       ? 'Текст заявки уже в чате WhatsApp. Отправьте его и приложите фото вмятины.'
-      : 'Откройте чат и напишите: марку машины, где вмятина и телефон. Приложите фото.';
+      : 'Текст заявки уже в чате WhatsApp. Отправьте его и приложите фото вмятины.';
     done.classList.add('show');
     window.open('https://wa.me/79656899911?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
